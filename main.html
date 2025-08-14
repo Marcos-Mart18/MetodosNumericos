@@ -1,0 +1,144 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Página principal — Portal Educativo</title>
+        <meta
+        name="description"
+        content="Página principal con tarjetas de acceso a dos secciones educativas."
+        />
+        <link rel="stylesheet" href="main.css" />
+    </head>
+    <body>
+        <a href="#contenido" class="sr-only">Saltar al contenido</a>
+        <div class="wrap">
+        <header>
+            <div class="hero">
+            <span class="badge" aria-hidden="true" title="Aprendizaje continuo">
+                <!-- ícono libro -->
+                <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+                >
+                <path
+                    d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                />
+                <path
+                    d="M4 5.5A2.5 2.5 0 0 1 6.5 3H8a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 19.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                />
+                </svg>
+                Métodos numéricos
+            </span>
+            <h1 id="contenido">Bienvenido</h1>
+            <p class="lead">
+                Elige una sección para continuar. Cada tarjeta es el acceso nosé q xd 
+            </p>
+            </div>
+        </header>
+
+        <main class="grid" aria-label="Secciones principales">
+            <!-- Semana 1 -->
+            <article class="card">
+            <div class="card-content">
+                <div class="card-kicker">Semana 1</div>
+                <h2>Teoría de errores</h2>
+                <p>
+                Calcular diferentes tipos de errores
+                </p>
+                <div class="actions">
+                <a
+                    class="btn"
+                    href="TheoryError/page.html"
+                >
+                    <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    >
+                    <path
+                        d="M5 12h14M13 5l7 7-7 7"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    />
+                    </svg>
+                    Entrar
+                </a>
+                </div>
+            </div>
+            </article>
+
+            <!-- Semana 2 -->
+            <article class="card">
+            <div class="card-content">
+                <div class="card-kicker">Semana 1</div>
+                <h2>Sistema aritmético punto flotante</h2>
+                <p>
+                Calcular número en el S. Punto Flotante
+                </p>
+                <div class="actions">
+                <a
+                    class="btn"
+                    href="puntoFlotante/page.html"
+                    aria-label="Ir a Programación creativa"
+                >
+                    <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                    >
+                    <path
+                        d="M5 12h14M13 5l7 7-7 7"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    />
+                    </svg>
+                    Entrar
+                </a>
+                </div>
+            </div>
+            </article>
+        </main>
+
+        <footer>
+            <small
+            >© <span id="y"></span> Made by Us jajajajajajaj
+            >
+        </footer>
+        </div>
+
+        <script>
+        // Año dinámico
+        document.getElementById("y").textContent = new Date().getFullYear();
+        </script>
+
+        <!-- Clase para accesibilidad -->
+        <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        </style>
+    </body>
+    </html>
