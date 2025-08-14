@@ -1,33 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TheoryError</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-    <h1>Calculadora de Errores</h1>
-    <form id="errorForm">
-      <label for="vv">Ingresa el valor verdadero:</label>
-      <input type="number" id="vv" step="any" required />
+<html lang="es">
 
-      <label for="va">Ingresa el valor aproximado:</label>
-      <input type="number" id="va" step="any" required />
-      <label for="va">Ingresa el numero de cifras significativas para los resultados:</label>
-      <input type="number" id="cs" step="any" required />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Errores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Calculadora de Errores</h1>
+
+    <form id="errorForm">
+      <label for="vv">Valor verdadero:</label>
+      <input type="number" id="vv" step="any" required>
+
+      <label for="va">Valor aproximado:</label>
+      <input type="number" id="va" step="any" required>
+
+      <label for="cs">Cifras significativas:</label>
+      <input type="number" id="cs" min="1" step="1" required>
+
       <button type="submit">Calcular</button>
     </form>
-    
+
     <div id="resultados" class="result" style="display:none;">
-      <span id="resultadoEt"></span>
-      <span id="resultadoEr"></span>
-      <span id="resultadoErp"></span>
+      <p id="resultadoEt"></p>
+      <p id="resultadoEr"></p>
+      <p id="resultadoErp"></p>
     </div>
   </div>
+
+  <script src="script.js"></script>
 </body>
-<script src="script.js">
-    
-</script>
+
 </html>
